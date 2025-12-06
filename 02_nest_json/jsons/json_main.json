@@ -1,0 +1,57 @@
+{
+    "id": 1024,
+    "name": "Sample Project",
+    "metadata": {
+        "created": "2023-11-10",
+        "updated": "2024-01-02",
+        "tags": [
+            "python",
+            "json",
+            "practice"
+        ],
+        "owner": {
+            "name": "Alice",
+            "role": "developer",
+            "permissions": {
+                "read": true,
+                "write": false,
+                "admin": false
+            }
+        }
+    },
+    "config": {
+        "version": 1,
+        "features": {
+            "logging": {
+                "enabled": true,
+                "level": "info"
+            },
+            "auth": {
+                "enabled": true,
+                "providers": [
+                    "google",
+                    "github"
+                ]
+            }
+        }
+    },
+    "items": [
+        {
+            "id": 1,
+            "desc": "First item",
+            "values": [
+                10,
+                20,
+                30
+            ]
+        },
+        {
+            "id": 2,
+            "desc": "Second item",
+            "values": [
+                5,
+                10
+            ]
+        }
+    ]
+}
