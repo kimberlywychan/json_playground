@@ -1,0 +1,11 @@
+{
+    "id": 2,
+    "name": "Bob",
+    "role": "Data Analyst",
+    "active": false,
+    "skills": [
+        "Excel",
+        "PowerBI",
+        "SQL"
+    ]
+}

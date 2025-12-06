@@ -1,0 +1,11 @@
+{
+    "id": 3,
+    "name": "Charlie",
+    "role": "Project Manager",
+    "active": true,
+    "skills": [
+        "Leadership",
+        "Communication",
+        "Planning"
+    ]
+}

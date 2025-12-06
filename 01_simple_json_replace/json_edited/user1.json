@@ -1,0 +1,11 @@
+{
+    "id": 1,
+    "name": "Alice",
+    "role": "Developer",
+    "active": 1,
+    "skills": [
+        "Python",
+        "SQL",
+        "Git"
+    ]
+}
